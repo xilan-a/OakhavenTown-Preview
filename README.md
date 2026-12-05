@@ -30,37 +30,51 @@ Layered coastal terrain spanning the harbor bay, wooden fishing piers, port mark
 
 ![OakhavenTown Harbor & Overview](docs/images/oakhaven_harbor_overview.png)
 
-### 2. Upper Town Fountain Square & Snow-Capped Mountains (Aerial View)
-Medieval timber-framed town layout centered around the fountain plaza, striped market stalls, and mountain backdrop:
+### Live Gameplay & Plugin Systems
 
-![OakhavenTown Upper Square Aerial](docs/images/oakhaven_town_square_aerial.png)
+### 2. Real-Time Embodied LLM Tavern NPC Dialogue (`EmbodiedGameAgent` · Live PIE)
+Unscripted, real-time LLM dialogue with tavern regular **Drunkard Bram** in `L_EGA_MicroTown`: live StateTree & emotion telemetry (`Emotion: Angry | LOD0 Focus Dialogue | State_ActiveDialogue | Respect / Fear / Disgust`), free-text player input, dynamic `Shift+1/2/3` contextual response & trade negotiation shortcuts, and tavern keeper **Old Tom** autonomously cooking at the stove in the background:
 
-### 3. Upper Market Street, Town Notice Board & Hilltop Windmill
-First/third-person street view showcasing stone steps, the interactive town notice board, merchant stalls, and the rotating hilltop windmill:
+![OakhavenTown Embodied LLM Tavern Dialogue](docs/images/oakhaven_ega_tavern_dialogue.jpg)
 
-![OakhavenTown Market Street](docs/images/oakhaven_market_street.png)
+### 3. Dual-Panel Storage, Inventory, Equipment & Survival HUD (`NormalInventory` · `UDSController` · `CoreGAS`)
+In-game storage chest & player backpack UI with category filters (`All` / `Consumables` / `Craftables`), sorting, farming & gathering tools (pickaxe, axe, sickle, hoe, watering can, fishing rod), equipment slots (`MainHand` / `OffHand`), currency, hotbar, minimap, top compass, and real-time survival thermodynamics (`15°C` / wetness / satiety):
 
-### 4. Enterable Hilltop Windmill (`Oakhaven_SM_Mill_Open`)
-Interactive coastal landmark featuring openable doors, an interior stone grinding workstation, loft storage chests, and rotating blades:
+![OakhavenTown Inventory & Survival HUD](docs/images/oakhaven_inventory_survival_hud.jpg)
 
-![OakhavenTown Hilltop Windmill](docs/images/oakhaven_hilltop_windmill.png)
+### 4. Full-Island Interactive World Map & Dynamic POI System (`GeneralWorldMap`)
+Complete island overview of OakhavenTown (Northwest Fishing Port, Player Homestead H12, Hilltop Windmill, Upper Fountain Plaza, and Mushroom Bay Lagoon) featuring category legend filters, zoom/pan, custom map pins, and double-click fast travel:
 
-### 5. Player Homestead (H12) — Farmland, Survival Workshop & Ore Nodes
-Buildable farming plots (`HomelandBuilder`), water well, furnace, crafting bench, grill, and surrounding ore/crystal gathering nodes:
+![OakhavenTown World Map & POI](docs/images/oakhaven_world_map_poi.jpg)
 
-![OakhavenTown Homestead & Survival Camp](docs/images/oakhaven_homestead_camp.png)
+### 5. Third-Person Town Exploration, Live HUD & NPC State Presence (`L_OakhavenTown` · Clear Day)
+Playable third-person perspective walking through the upper market plaza toward the hilltop windmill with live compass landmarks, minimap, hotbar, thermodynamics/satiety HUD, and world-space NPC status plates (e.g., Tavern Card Regular Tom):
 
-### 6. Forest Village Path & Outdoor Barrel Card Table
-Outdoor card table (`MiniGameCollection` / `C_CardGameTableActor`) supporting seated multiplayer and AI bot matches:
+![OakhavenTown Gameplay & HUD](docs/images/oakhaven_gameplay_town_hud.jpg)
 
-![OakhavenTown Village & Card Table](docs/images/oakhaven_village_cardtable.png)
+### 6. Mushroom Bay Lagoon Night Exploration (`UDSController` · Starry Night)
+Live third-person night exploration across the bioluminescent Mushroom Bay Lagoon with glowing mushrooms, luminous crystal clusters, glowing willows, starry skies, and live survival HUD:
 
-### 7. Interactive World Map & Dynamic POI Tracking (`GeneralWorldMap`)
-Displays the player homestead (H12), live dynamic NPC pins (e.g., Tavern Card Regular Tom), category filters, zoom/pan, and fast travel:
+![OakhavenTown Mushroom Lagoon Night](docs/images/oakhaven_mushroom_lagoon_night.jpg)
 
-![OakhavenTown World Map & POI](docs/images/oakhaven_world_map_poi.png)
+### Dynamic Time-of-Day, Weather & Town Landmarks (`UDSController`)
 
-### 8. EGA MicroTown Spatial Topology & SmartObject Layout (`L_EGA_MicroTown`)
+### 7. Live Thunderstorm & Lightning Flash (`UDSController` · Live PIE HUD)
+Real-time PIE thunderstorm in the upper fountain square capturing a live lightning flash illuminating the hilltop windmill, market stall, glowing fountain, diagonal rain streaks, and full survival HUD:
+
+![OakhavenTown Lightning Rainstorm HUD](docs/images/oakhaven_lightning_rainstorm_hud.jpg)
+
+### 8. Enterable Hilltop Windmill (`Oakhaven_SM_Mill_Open` · Golden Hour Sunset)
+Interactive coastal landmark bathed in warm sunset clouds, glowing porch lantern, and long golden meadow shadows—featuring openable doors, an interior stone grinding workstation, loft storage chests, and rotating blades:
+
+![OakhavenTown Hilltop Windmill Sunset](docs/images/oakhaven_hilltop_windmill.png)
+
+### 9. Upper Market Plaza (`UDSController` · Live PIE Rainstorm)
+Runtime PIE rainstorm over the upper fountain square featuring dynamic Niagara rain streaks, cobblestone raindrop splashes, wet surface reflections, and warm glowing tavern/house windows:
+
+![OakhavenTown Market Plaza Rainstorm](docs/images/oakhaven_market_street.png)
+
+### 10. EGA MicroTown Spatial Topology & SmartObject Layout (`L_EGA_MicroTown`)
 Compact sandbox town layout (tavern, smithy, inn, plaza well, market stalls, and notice board) designed for embodied multi-agent verification:
 
 ![OakhavenTown MicroTown Layout](docs/images/oakhaven_microtown_layout.png)
