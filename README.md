@@ -25,6 +25,9 @@ Inspired by classic fantasy taverns and modern AI Agents, **OakhavenTown** explo
 
 ## 📸 In-Engine Screenshots
 
+> [!NOTE]
+> **Early Work-in-Progress Notice**: The game is still in an early development stage. Not all gameplay systems and plugins have been fully integrated into `OakhavenTown` yet, and the in-game UI has not undergone deep visual polish. Screenshots reflect active engineering milestones rather than final shipping quality.
+
 ### World Scenery & Dynamic Weather (`L_OakhavenTown`)
 
 ### 1. Oakhaven Harbor, Fishing Docks & Hilltop Town Overview (`L_OakhavenTown` · Clear Day)
@@ -72,6 +75,9 @@ Complete island overview of OakhavenTown (Northwest Fishing Port, Player Homeste
 ![OakhavenTown World Map & POI](docs/images/oakhaven_world_map_poi.jpg)
 
 ### Embodied LLM Multi-Agent Sandbox (`EmbodiedGameAgent`)
+
+> [!NOTE]
+> `EmbodiedGameAgent` (`EGA`) is currently in early development, active debugging, and ongoing optimization—the sandbox visuals, dialogue UI, and agent behaviors shown below are work-in-progress snapshots and do not represent final quality.
 
 ### 9. EGA MicroTown Spatial Topology & SmartObject Layout (`L_EGA_MicroTown`)
 Compact sandbox town layout (tavern, smithy, inn, plaza well, market stalls, and notice board) designed for embodied multi-agent verification:

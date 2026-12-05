@@ -25,6 +25,9 @@
 
 ## 📸 OakhavenTown 实机与场景截图（Screenshots）
 
+> [!NOTE]
+> **早期开发阶段说明（Work-in-Progress）**：本项目目前仍处于早期开发阶段，`OakhavenTown` 中尚未接入全部玩法与插件系统，当前 UI 也暂未进行深度美术与交互打磨。以下截图仅反映当前工程阶段进展，不代表最终品质。
+
 ### 城镇风光与动态天气（`L_OakhavenTown`）
 
 ### 1. 橡木港海湾码头、渔船与山城全景（`L_OakhavenTown` · 晴朗白昼）
@@ -72,6 +75,9 @@
 ![OakhavenTown World Map & POI](docs/images/oakhaven_world_map_poi.jpg)
 
 ### 具身 LLM 多智能体沙盒（`EmbodiedGameAgent`）
+
+> [!NOTE]
+> `EmbodiedGameAgent`（`EGA`）目前仍处于早期开发、调试与持续优化阶段，以下沙盒场景、对话界面与智能体表现均为阶段性原型，不代表最终品质。
 
 ### 9. EGA 微型城镇空间拓扑与 SmartObject 布局（`L_EGA_MicroTown`）
 用于具身多智能体沙盒测试的紧凑城镇布局（酒馆、铁匠铺、旅店、广场水井、市集摊位与公告栏）：
