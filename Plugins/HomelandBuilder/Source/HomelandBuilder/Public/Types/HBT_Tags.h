@@ -1,0 +1,44 @@
+// Copyright @Xilan
+
+#pragma once
+
+#include "CoreMinimal.h"
+#include "NativeGameplayTags.h"
+
+namespace HBT_Tags
+{
+	namespace OrderState
+	{
+		HOMELANDBUILDER_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(None);
+		HOMELANDBUILDER_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(Building);
+		HOMELANDBUILDER_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(Completed);
+	}
+
+	namespace Result
+	{
+		HOMELANDBUILDER_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(Success);
+		HOMELANDBUILDER_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(InvalidParcel);
+		HOMELANDBUILDER_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(OwnershipDenied);
+		HOMELANDBUILDER_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(AlreadyOccupied);
+		HOMELANDBUILDER_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(TemplateRejected);
+		HOMELANDBUILDER_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(InsufficientMoney);
+		HOMELANDBUILDER_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(InsufficientItems);
+		HOMELANDBUILDER_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(NoActiveOrder);
+	}
+
+	/**
+	 * 模板业务分类 Tag。
+	 *
+	 * - 在 UHBT_TemplateAssetDefinition.TemplateTags 上声明（设计师 BP 资产里勾选）；
+	 * - 在 ParcelDefinition.AllowedTemplateTags 上限定（Parcel 仅接受这些类型）。
+	 *
+	 * 默认提供商店 / 仓库 / 住宅 / 公寓四个测试 Tag；可按需扩展（如 Tavern、Factory 等）。
+	 */
+	namespace TemplateType
+	{
+		HOMELANDBUILDER_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(Shop);
+		HOMELANDBUILDER_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(Warehouse);
+		HOMELANDBUILDER_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(House);
+		HOMELANDBUILDER_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(Apartment);
+	}
+}

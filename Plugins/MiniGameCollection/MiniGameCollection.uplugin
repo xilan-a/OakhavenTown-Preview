@@ -1,0 +1,31 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "MiniGameCollection",
+	"Description": "Cooker 项目的小游戏合集：收录传统小游戏（棋类、牌类等）与电子小游戏（街机类等），提供统一的小游戏入口与玩法框架。",
+	"Category": "Gameplay",
+	"CreatedBy": "Cooker Dev",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Plugins": [
+		{
+			"Name": "EnhancedInput",
+			"Enabled": true
+		}
+	],
+	"Modules": [
+		{
+			"Name": "MiniGameCollection",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "MiniGameCollectionEditor",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit"
+		}
+	]
+}

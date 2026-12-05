@@ -1,0 +1,20 @@
+# Showcase repository — source code, docs & curated screenshots only
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+.idea/
+.vscode/
+*.uasset
+*.umap
+*.dll
+*.exe
+*.pdb
+*.zip
+*.db
+*.sqlite
+__pycache__/
+*.pyc
+.env
+*.local

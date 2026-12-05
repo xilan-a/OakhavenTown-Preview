@@ -1,0 +1,48 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "NormalInventory",
+	"Description": "Cooker 项目的玩家背包与物品系统：Item Definition / Manifest / FastArray 复制、Itemized 与 Lightweight 两种存储模式、商店/丢弃/拾取交互、Hotbar 和 UI。",
+	"Category": "Gameplay",
+	"CreatedBy": "XiLan",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Plugins": [
+		{
+			"Name": "ExampleInteraction",
+			"Enabled": true
+		},
+		{
+			"Name": "StructUtils",
+			"Enabled": true
+		},
+		{
+			"Name": "GameplayAbilities",
+			"Enabled": true
+		},
+		{
+			"Name": "EnhancedInput",
+			"Enabled": true
+		}
+	],
+	"Modules": [
+		{
+			"Name": "NormalInventory",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "NormalInventoryEditor",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit"
+		},
+		{
+			"Name": "NormalInventoryLevel",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}

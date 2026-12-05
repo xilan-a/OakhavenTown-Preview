@@ -1,0 +1,54 @@
+// Copyright @Xilan
+
+#pragma once
+
+#include "CoreMinimal.h"
+#include "NativeGameplayTags.h"
+
+namespace SDQ_Tags
+{
+	namespace Dialogue
+	{
+		SIMPLEDIALOGUE_QUEST_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(Daily);
+		SIMPLEDIALOGUE_QUEST_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(Quest);
+		SIMPLEDIALOGUE_QUEST_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(Function);
+	}
+
+	namespace Quest
+	{
+		SIMPLEDIALOGUE_QUEST_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(MainRoot);
+		SIMPLEDIALOGUE_QUEST_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(SideRoot);
+
+		/** Legacy sample/test quest tags retained for backward compatibility with existing save/runtime tests. */
+		namespace Main
+		{
+			SIMPLEDIALOGUE_QUEST_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(FindBlacksmith);
+			namespace Stage
+			{
+				SIMPLEDIALOGUE_QUEST_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(GoToForge);
+				SIMPLEDIALOGUE_QUEST_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(TalkToSmith);
+				SIMPLEDIALOGUE_QUEST_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(GetSword);
+				SIMPLEDIALOGUE_QUEST_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(GiveSword);
+			}
+		}
+
+		namespace Stage
+		{
+			SIMPLEDIALOGUE_QUEST_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(Return);
+			SIMPLEDIALOGUE_QUEST_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(Success);
+			SIMPLEDIALOGUE_QUEST_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(Complete);
+			SIMPLEDIALOGUE_QUEST_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(Failed);
+		}
+
+		namespace Location
+		{
+			SIMPLEDIALOGUE_QUEST_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(Forge);
+		}
+	}
+
+	namespace NPC
+	{
+		/** Legacy sample/test NPC tag retained for backward compatibility with existing save/runtime tests. */
+		SIMPLEDIALOGUE_QUEST_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(Blacksmith);
+	}
+}
