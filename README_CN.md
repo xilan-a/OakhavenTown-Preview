@@ -25,59 +25,63 @@
 
 ## 📸 OakhavenTown 实机与场景截图（Screenshots）
 
-### 1. 橡木港海湾码头、渔船与山城全景（`L_OakhavenTown`）
+### 城镇风光与动态天气（`L_OakhavenTown`）
+
+### 1. 橡木港海湾码头、渔船与山城全景（`L_OakhavenTown` · 晴朗白昼）
 碧蓝海湾、木栈渔船码头、海港市集与通往上城广场与山顶风车的立体地形层次：
 
 ![OakhavenTown Harbor & Overview](docs/images/oakhaven_harbor_overview.png)
 
-### 实机玩法与插件系统展示
-
-### 2. 具身 LLM 酒馆 NPC 实时自由对话（`EmbodiedGameAgent` · PIE 实机）
-在 `L_EGA_MicroTown` 中与酒馆常客**醉汉布拉姆**展开无剧本 LLM 自由对话：顶部实时展示情绪与状态机遥测（`情绪: 愤怒 | LOD0 焦点对话 | State_ActiveDialogue | 敬重/恐惧/厌恶`）、支持底部自由发言与左侧 `Shift+1/2/3` 动态情境选项/买卖委托，背景中酒馆掌柜**老汤姆**正自主在灶台备餐：
-
-![OakhavenTown Embodied LLM Tavern Dialogue](docs/images/oakhaven_ega_tavern_dialogue.jpg)
-
-### 3. 双栏储物箱・背包・装备栏与生存状态 HUD（`NormalInventory` · `UDSController` · `CoreGAS`）
-实机展示容器储物箱与玩家背包双栏交互、分类筛选与一键整理、种田/采集全套工具（镐、斧、镰刀、锄头、水壶、钓竿）、主副手装备槽、快捷栏、小地图、顶部罗盘以及实时温度/淋湿/饱食度生存面板：
-
-![OakhavenTown Inventory & Survival HUD](docs/images/oakhaven_inventory_survival_hud.jpg)
-
-### 4. 全岛交互式世界地图与动态 POI 追踪系统（`GeneralWorldMap`）
-完整呈现橡木港全岛地形与核心地标（西北渔港码头、橡木港家园 H12、风车山丘、城镇喷泉市集、魔菇海湾泻湖），支持左侧图例筛选、缩放平移、右键自定义标记与双击快速传送：
-
-![OakhavenTown World Map & POI](docs/images/oakhaven_world_map_poi.jpg)
-
-### 5. 第三人称城镇探索、实时 HUD 与 NPC 状态铭牌（`L_OakhavenTown` · 晴朗白昼）
-第三人称穿行上城市集广场并远眺山顶风车，同屏展示顶部地标罗盘、小地图、快捷栏、实时体感温度/饱食度状态以及世界空间 NPC 状态铭牌（如「酒馆牌友·汤姆 · 常驻牌客 · 平静」）：
-
-![OakhavenTown Gameplay & HUD](docs/images/oakhaven_gameplay_town_hud.jpg)
-
-### 6. 魔菇海湾泻湖夜间探索（`UDSController` · 星空之夜）
-夜间第三人称穿行荧光魔菇林与发光水晶群，展示动态星空昼夜循环、发光柳树景观与实时生存状态 HUD：
-
-![OakhavenTown Mushroom Lagoon Night](docs/images/oakhaven_mushroom_lagoon_night.jpg)
-
-### 动态昼夜、天气变化与城镇地标（`UDSController`）
-
-### 7. 实机雷雨闪电瞬间（`UDSController` · PIE 实机 HUD）
-上城喷泉广场 PIE 实机雷雨天气中抓拍的闪电光照瞬间，强光瞬间照亮山顶风车、市集摊位、发光喷泉与满屏斜落雨丝，同屏保留完整实时生存 HUD：
-
-![OakhavenTown Lightning Rainstorm HUD](docs/images/oakhaven_lightning_rainstorm_hud.jpg)
-
-### 8. 山顶可进入式开放风车磨坊（`Oakhaven_SM_Mill_Open` · 金色日落）
+### 2. 山顶可进入式开放风车磨坊（`Oakhaven_SM_Mill_Open` · 金色日落）
 金色夕阳云霞与暖色门灯映照下的山顶地标，支持开合门交互、室内石磨坊工位、阁楼储物箱与旋转风叶：
 
 ![OakhavenTown Hilltop Windmill Sunset](docs/images/oakhaven_hilltop_windmill.png)
 
-### 9. 上城市集喷泉广场（`UDSController` · PIE 实机暴雨）
-PIE 运行态下的动态暴雨天气，清晰呈现斜落雨丝、石板地与喷泉边缘的雨滴溅射粒子、潮湿反光地面以及雨雾中透出暖光的镇民屋窗：
+### 3. 上城市集喷泉广场（`UDSController` · 暴雨天气）
+动态暴雨下的上城喷泉广场，清晰呈现斜落雨丝、石板地与喷泉边缘的雨滴溅射粒子、潮湿反光地面以及雨雾中透出暖光的镇民屋窗：
 
 ![OakhavenTown Market Plaza Rainstorm](docs/images/oakhaven_market_street.png)
 
-### 10. EGA 微型城镇空间拓扑与 SmartObject 布局（`L_EGA_MicroTown`）
+### PIE 实机探索与昼夜变化
+
+### 4. 第三人称城镇探索、实时 HUD 与 NPC 状态铭牌（`L_OakhavenTown` · 晴朗白昼）
+第三人称穿行上城市集广场并远眺山顶风车，同屏展示顶部地标罗盘、小地图、快捷栏、实时体感温度/饱食度状态以及世界空间 NPC 状态铭牌（如「酒馆牌友·汤姆 · 常驻牌客 · 平静」）：
+
+![OakhavenTown Gameplay & HUD](docs/images/oakhaven_gameplay_town_hud.jpg)
+
+### 5. 魔菇海湾泻湖夜间探索（`UDSController` · 星空之夜）
+夜间第三人称穿行荧光魔菇林与发光水晶群，展示动态星空昼夜循环、发光柳树景观与实时生存状态 HUD：
+
+![OakhavenTown Mushroom Lagoon Night](docs/images/oakhaven_mushroom_lagoon_night.jpg)
+
+### 6. 实机雷雨闪电瞬间（`UDSController` · PIE 实机）
+上城喷泉广场 PIE 实机雷雨天气中抓拍的闪电光照瞬间，强光瞬间照亮山顶风车、市集摊位、发光喷泉与满屏斜落雨丝，同屏保留完整实时生存 HUD：
+
+![OakhavenTown Lightning Rainstorm HUD](docs/images/oakhaven_lightning_rainstorm_hud.jpg)
+
+### 核心玩法 UI 演示
+
+### 7. 双栏储物箱・背包・装备栏与生存状态 HUD（`NormalInventory` · `UDSController` · `CoreGAS`）
+实机展示容器储物箱与玩家背包双栏交互、分类筛选与一键整理、种田/采集全套工具（镐、斧、镰刀、锄头、水壶、钓竿）、主副手装备槽、快捷栏、小地图、顶部罗盘以及实时温度/淋湿/饱食度生存面板：
+
+![OakhavenTown Inventory & Survival HUD](docs/images/oakhaven_inventory_survival_hud.jpg)
+
+### 8. 全岛交互式世界地图与动态 POI 追踪系统（`GeneralWorldMap`）
+完整呈现橡木港全岛地形与核心地标（西北渔港码头、橡木港家园 H12、风车山丘、城镇喷泉市集、魔菇海湾泻湖），支持左侧图例筛选、缩放平移、右键自定义标记与双击快速传送：
+
+![OakhavenTown World Map & POI](docs/images/oakhaven_world_map_poi.jpg)
+
+### 具身 LLM 多智能体沙盒（`EmbodiedGameAgent`）
+
+### 9. EGA 微型城镇空间拓扑与 SmartObject 布局（`L_EGA_MicroTown`）
 用于具身多智能体沙盒测试的紧凑城镇布局（酒馆、铁匠铺、旅店、广场水井、市集摊位与公告栏）：
 
 ![OakhavenTown MicroTown Layout](docs/images/oakhaven_microtown_layout.png)
+
+### 10. 具身 LLM 酒馆 NPC 实时自由对话（`EmbodiedGameAgent` · PIE 实机）
+在 `L_EGA_MicroTown` 中与酒馆常客**醉汉布拉姆**展开无剧本 LLM 自由对话：顶部实时展示情绪与状态机遥测（`情绪: 愤怒 | LOD0 焦点对话 | State_ActiveDialogue | 敬重/恐惧/厌恶`）、支持底部自由发言与左侧 `Shift+1/2/3` 动态情境选项/买卖委托，背景中酒馆掌柜**老汤姆**正自主在灶台备餐：
+
+![OakhavenTown Embodied LLM Tavern Dialogue](docs/images/oakhaven_ega_tavern_dialogue.jpg)
 
 ---
 
