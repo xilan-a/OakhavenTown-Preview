@@ -21,30 +21,45 @@
 
 ---
 
-## 📸 编辑器与运行实机截图（Screenshots）
+## 📸 OakhavenTown 实机与场景截图（Screenshots）
 
-### 1. EGA 具身智能体实时调试台（`L_EGA_ProvingGrounds`）
-展示双脑推理（System 1 快速评估 + System 2 慢思考推理）、7 组城镇行为实验开关、酒馆老板「老汤姆」实时内心/潜台词/微表情/C++ 主权裁决网关/情景记忆/社会关系监视面板与快捷交互调试栏：
+### 1. 橡木港海湾码头、渔船与山城全景（`L_OakhavenTown`）
+碧蓝海湾、木栈渔船码头、海港市集与通往上城广场与山顶风车的立体地形层次：
 
-![EGA Proving Grounds Inspector](docs/images/ega_proving_grounds_inspector.png)
+![OakhavenTown Harbor & Overview](docs/images/oakhaven_harbor_overview.png)
 
-### 2. MicroTown 实时模型与思考强度热切换面板 + 生存 HUD（`L_EGA_MicroTown`）
-展示运行期动态切换模型与思考深度（`Low / Medium / High / XHigh`）、城镇 NPC 具身状态以及实时温度/湿度/饱食度/小地图/精力 HUD：
+### 2. 上城中心喷泉广场与雪山背景鸟瞰
+环绕喷泉广场的中世纪木构城镇、红白条纹市集摊位与远方雪山群峰：
 
-![EGA MicroTown Model & HUD](docs/images/ega_microtown_model_panel.png)
+![OakhavenTown Upper Square Aerial](docs/images/oakhaven_town_square_aerial.png)
 
-### 3. 橡木港风格化村庄与户外牌桌场景（`OakhavenTown`）
-风格化林间村道、酒馆建筑群、后山矿区与可交互酒桶牌桌（支持多人棋牌对局与 AI 牌友）：
+### 3. 上城市集街道、公告栏与远眺山顶风车
+第一/第三人称街道视角下的石阶广场、城镇公告栏、商贩摊位与山崖上的旋转风车：
+
+![OakhavenTown Market Street](docs/images/oakhaven_market_street.png)
+
+### 4. 山顶可进入式开放风车磨坊（`Oakhaven_SM_Mill_Open`）
+支持开合门交互、室内石磨坊工位、阁楼储物箱与旋转风叶的山顶地标：
+
+![OakhavenTown Hilltop Windmill](docs/images/oakhaven_hilltop_windmill.png)
+
+### 5. 玩家家园 H12 农田小屋、生存工坊与矿脉区
+包含可建造农田地块（`HomelandBuilder`）、水井、熔炉、工作台、烤架及周边矿石/水晶采集点：
+
+![OakhavenTown Homestead & Survival Camp](docs/images/oakhaven_homestead_camp.png)
+
+### 6. 林间村道与户外酒桶牌桌场景
+支持多人/AI 牌友入座对局的户外牌桌（`MiniGameCollection` / `C_CardGameTableActor`）：
 
 ![OakhavenTown Village & Card Table](docs/images/oakhaven_village_cardtable.png)
 
-### 4. 交互式世界地图与动态 POI 追踪系统（`GeneralWorldMap`）
+### 7. 交互式世界地图与动态 POI 追踪系统（`GeneralWorldMap`）
 展示橡木港家园（H12 玩家小屋与农田）、动态 NPC 标记（如「酒馆牌友·汤姆」）、图例筛选、缩放与快速传送：
 
 ![OakhavenTown World Map & POI](docs/images/oakhaven_world_map_poi.png)
 
-### 5. EGA 微型城镇空间拓扑与 SmartObject 布局
-酒馆、铁匠铺、旅店、广场水井、工位交互点与 NPC 导航/感知范围拓扑：
+### 8. EGA 微型城镇空间拓扑与 SmartObject 布局（`L_EGA_MicroTown`）
+用于具身多智能体沙盒测试的紧凑城镇布局（酒馆、铁匠铺、旅店、广场水井、市集摊位与公告栏）：
 
 ![OakhavenTown MicroTown Layout](docs/images/oakhaven_microtown_layout.png)
 
